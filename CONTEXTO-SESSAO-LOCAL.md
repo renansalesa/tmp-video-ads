@@ -9,18 +9,9 @@
 ### Objetivo
 Subir **1 anúncio** na conta da **Lovestyle** pelo **ADS Copilot do Performads** (`https://performads.pages.dev/ads-copilot/create`), usando o navegador (extensão Claude no Chrome), seguindo o Playbook.
 
-### Por que pelo navegador e não pelo conector da Meta
-- O conector Meta Ads (Facebook MCP) enxerga a conta, mas **ainda não deixa criar nada nela**:
-  - Conta: **Ca Lovestyle 01**, ID `1604918584691636`, empresa (BM) **Lovestyle** (`1537250736369837`).
-  - Status: ATIVA, com forma de pagamento, em BRL.
-  - `is_ads_mcp_enabled = false`. A Meta diz que o recurso está "sendo liberado aos poucos". Não depende de permissão nem de pagamento.
-- Contas que **já funcionam** pelo conector, caso precise: Wazzu Original, Debrand, Paola Giacomelli, Amorinho, Koralfit, Mavih, Xita Kids, Madê Boutique e Rema (CA 01). A Loliah (Menina Chik) também está bloqueada e com status UNSETTLED.
-- Vale testar o conector de novo de tempos em tempos. Quando a Lovestyle for liberada, dá para publicar sem navegador.
-
-### Por que não deu na sessão na nuvem
-- A sessão na nuvem não tem o Chrome do usuário. O navegador interno de lá não tem janela para o usuário interagir.
-- O Performads pede **e-mail e senha** (`/auth`, tela "Central de Performance → Entre na sua conta"). Na nuvem, o agente teria que digitar a senha, e ela passaria pelo chat. **Decisão: não fazer isso.**
-- Na sessão local, o usuário loga no próprio Chrome e o agente usa a sessão já aberta. **O agente nunca digita nem pede senha.**
+### Duas formas de subir campanha
+1. **Direto pelo conector da Meta (MCP)**: mais rápido, sem navegador. Só funciona nas contas em que o conector já está liberado. Algumas contas ainda não estão disponíveis para acesso direto pelo MCP da Meta.
+2. **Pelo Performance Ads (ADS Copilot)**, no navegador: serve para qualquer conta, inclusive as que já têm o MCP direto. É justamente a opção viável quando a conta ainda não está liberada no MCP, como no caso da **Lovestyle**.
 
 ### Skills disponíveis
 - `relatorio-performads`: **só leitura**. Puxa relatório e performance no Performads. Não serve para publicar.
