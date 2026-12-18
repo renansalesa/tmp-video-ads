@@ -13,6 +13,18 @@ Subir **1 anúncio** na conta da **Lovestyle** pelo **ADS Copilot do Performads*
 1. **Direto pelo conector da Meta (MCP)**: mais rápido, sem navegador. Só funciona nas contas em que o conector já está liberado. Algumas contas ainda não estão disponíveis para acesso direto pelo MCP da Meta.
 2. **Pelo Performance Ads (ADS Copilot)**, no navegador: serve para qualquer conta, inclusive as que já têm o MCP direto. É justamente a opção viável quando a conta ainda não está liberada no MCP, como no caso da **Lovestyle**.
 
+### Tarefa em andamento: funil Quiz da Rema (pasta "teste funil")
+Pedido do Renan: subir 3 campanhas na conta **Ca 01 Rema** (`1689359162395061`), que é liberada no conector da Meta e pode ser publicada direto pelo MCP.
+- **Página:** Rema Aceleradora de Ecommerce (`1068838699656232`), termos de lead aceitos.
+- **Pixel:** Rema Aceleradora de Ecommerce (`1079336298146320`), ativo.
+- **Padrão de nome:** `dd.mm_H1_cbom_lead_QUIZ_..._(teste-funil)` + H2. Tudo em PAUSED.
+- **Topo 1:** vídeos "topo filtrando". **Topo 2:** vídeos "topo filtrando B-roll" (confirmar). **Remarketing:** público novo.
+- **Público do remarketing:** quem viu 50% ou mais de cada vídeo do Topo filtrando (sem os de B-roll) **OU** quem acessou o link do quiz (público de site pelo pixel, 30 dias). Sugestão: excluir quem já virou lead.
+  - O MCP da Meta **não cria** público de visualização de vídeo. Publicar o topo primeiro, passar a lista de vídeos ao Renan, ele cria no Gerenciador, e depois ligar no remarketing.
+- **Pendências para fechar o brief:** criativos da pasta e a divisão por campanha; link do quiz (+UTM); copy (ou usar a skill copywriter-senior); orçamento diário de cada campanha; se "campanha de geração de leads" é o objetivo das 3 ou uma 4ª campanha; confirmação Topo 1 = filtrando e Topo 2 = B-roll.
+- **Atenção:** nos últimos 90 dias as campanhas de lead registraram só 1 lead pelo pixel. Conferir se o evento Lead dispara no fim do quiz antes de pôr verba.
+- **Fluxo:** montar o brief, o Renan aprova, publicar em PAUSED (H1+H2), registrar os IDs, criar os públicos.
+
 ### Skills disponíveis
 - `relatorio-performads`: **só leitura**. Puxa relatório e performance no Performads. Não serve para publicar.
 - `subir-anuncio-performads` (criada a partir do Playbook): publicação pelo ADS Copilot. Está em `skills/subir-anuncio-performads/`, com um `.zip` ao lado para importar em Configurações → Skills.
